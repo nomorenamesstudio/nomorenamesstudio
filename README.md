@@ -13,29 +13,31 @@
 
 ## The tools
 
-| Tool | What it is | Live |
-| --- | --- | --- |
-| 👻&nbsp;**[ghosted](https://github.com/nomorenamesstudio/ghosted)** | Job-application tracker. Every application and its timeline in one place, with the quiet ones in their own section. | [ghosted.boo](https://ghosted.boo) |
-| 📻&nbsp;**[juuku](https://github.com/nomorenamesstudio/juuku)** | The remote Navidrome never had: browse, queue, skip and set the volume on the box with the speakers, from any browser. | [juuku.nomorenames.studio](https://juuku.nomorenames.studio) |
-| 🖼️&nbsp;**[keret](https://github.com/nomorenamesstudio/keret)** | Photo wall builder. A folder of photographs becomes one static wall you pan and zoom, built from the CLI or in your browser. | [keret.nomorenames.studio](https://keret.nomorenames.studio) |
-| 🫥&nbsp;**[huldr](https://github.com/nomorenamesstudio/huldr)** | Photo censor that runs in your browser. Scrubs eyes, faces and anything else that gives someone away, for good, then covers the spot with a corrupted-JPEG glitch instead of a black bar. Nothing is uploaded. | [huldr.nomorenames.studio](https://huldr.nomorenames.studio) |
+**🫥 [huldr](https://huldr.nomorenames.studio)**<br>
+Photo censor that runs in your browser. Scrubs eyes, faces and anything else that gives someone away, for good, then covers the spot with a corrupted-JPEG glitch instead of a black bar. Nothing is uploaded.<br>
+<sub>[huldr.nomorenames.studio](https://huldr.nomorenames.studio) · [GitHub](https://github.com/nomorenamesstudio/huldr)</sub>
 
-<p align="center">
-  <a href="https://ghosted.boo"><img src="https://raw.githubusercontent.com/nomorenamesstudio/ghosted/main/docs/assets/board.jpg" height="150" alt="ghosted: applications in five columns, from applied to rejected"></a>
-  <a href="https://juuku.nomorenames.studio"><img src="https://raw.githubusercontent.com/nomorenamesstudio/juuku/main/site/images/modern/home.jpg" height="150" alt="juuku: album grid with the player docked at the bottom"></a>
-  <a href="https://keret.nomorenames.studio"><img src="https://raw.githubusercontent.com/nomorenamesstudio/keret/main/docs/assets/demo-wall.jpg" height="150" alt="keret: a wall of polaroid photographs you pan and zoom"></a>
-  <a href="https://huldr.nomorenames.studio"><img src="https://raw.githubusercontent.com/nomorenamesstudio/huldr/main/docs/images/after.jpg" height="150" alt="huldr: a portrait whose eyes are replaced by streaks and blocks of corrupted JPEG data"></a>
-</p>
+**👻 [ghosted](https://ghosted.boo)**<br>
+Job-application tracker. Every application and its timeline in one place, with the quiet ones in their own section.<br>
+<sub>[ghosted.boo](https://ghosted.boo) · [GitHub](https://github.com/nomorenamesstudio/ghosted)</sub>
+
+**📻 [juuku](https://juuku.nomorenames.studio)**<br>
+The remote Navidrome never had: browse, queue, skip and set the volume on the box with the speakers, from any browser.<br>
+<sub>[juuku.nomorenames.studio](https://juuku.nomorenames.studio) · [GitHub](https://github.com/nomorenamesstudio/juuku)</sub>
+
+**🖼️ [keret](https://keret.nomorenames.studio)**<br>
+Photo wall builder. A folder of photographs becomes one static wall you pan and zoom, built from the CLI or in your browser.<br>
+<sub>[keret.nomorenames.studio](https://keret.nomorenames.studio) · [GitHub](https://github.com/nomorenamesstudio/keret)</sub>
 
 All free, MIT and self-hostable, with no AI service behind them — no API key, no tokens, no model bill. They run on a Raspberry Pi, a VPS, or GitHub Pages for nothing.
 
 ## In the oven
 
-| Tool | What it is |
-| --- | --- |
-| 📝&nbsp;**[paddō](https://github.com/nomorenamesstudio/paddo)** | Markdown editor for prose. One calm column, live sync between your phone and your laptop, and an MCP server: an agent you already use can suggest edits, and you accept or reject each one. No agent needed to write in it. |
+**📝 [paddō](https://github.com/nomorenamesstudio/paddo)**<br>
+Markdown editor for prose. One calm column, live sync between your phone and your laptop, and an MCP server: an agent you already use can suggest edits, and you accept or reject each one. No agent needed to write in it.<br>
+<sub>[GitHub](https://github.com/nomorenamesstudio/paddo)</sub>
 
-Version 0.1 and still moving: the source is up, there is no hosted demo yet. It joins the table above when it ships.
+Version 0.1 and still moving: the source is up, there is no hosted demo yet. It joins the list above when it ships.
 
 ## Why these exist
 
