@@ -4,7 +4,7 @@
   "kind": "user",
   "seed": "3975f4e727309e71",
   "planted": "2016-04-12",
-  "last_grown": "2026-12-28",
+  "last_grown": "2026-12-29",
   "trunk": {
     "height": 24,
     "girth": 4,
@@ -274,7 +274,7 @@
   "vitals": {
     "phase": "growing",
     "streak_days": 0,
-    "idle_days": 1,
+    "idle_days": 2,
     "commits_total": 1069,
     "stars_total": 13,
     "public_repos": 10,
@@ -284,7 +284,7 @@
       "R_kgDOVNWQIA": 4,
       "R_kgDOVikWdA": 0,
       "R_kgDOVxcngg": 0,
-      "R_kgDOWADD9Q": 139,
+      "R_kgDOWADD9Q": 111,
       "R_kgDOWLCdUA": 120
     },
     "grew": {}
